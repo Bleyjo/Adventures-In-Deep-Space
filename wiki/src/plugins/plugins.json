@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "plugins": {
+    "rounded-images": {
+      "repo": "oleeskild/garden-plugin-rounded-images",
+      "installedVersion": "1.0.0",
+      "installedRef": "v1.0.0",
+      "installedAt": "2026-12-16T23:04:41.378Z",
+      "enabled": true,
+      "files": [
+        "wiki/src/plugins/rounded-images/README.md",
+        "wiki/src/plugins/rounded-images/garden-plugin.json",
+        "wiki/src/plugins/rounded-images/screenshot.png",
+        "wiki/src/plugins/rounded-images/templates/style.njk"
+      ]
+    }
+  }
+}
