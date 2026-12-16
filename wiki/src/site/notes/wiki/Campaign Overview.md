@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/wiki/campaign-overview/","tags":["gardenEntry"],"dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/wiki/campaign-overview/","tags":["gardenEntry"],"dgHomeLink":true,"dg-note-properties":{}}
 ---
 
 It is an age of galactic exploration. A large cluster of sentient species have formed what is known as the **Core Sectors**, a teeming hive of different life forms and cultures. Four hundred years have passed since the formation of **The Pact**, an alliance forged by the most powerful and influential civilisations of known space. United by a common desire to survive and prosper in an otherwise harsh and uncaring universe, its members pledged cooperation, mutual defence, and exploration. The Pact rules over the Core with a unified goal of peace and to further exploration of the galaxy. 
