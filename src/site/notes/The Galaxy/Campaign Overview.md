@@ -4,7 +4,7 @@
 
 It is an age of galactic exploration. A large cluster of sentient species have formed what is known as the **[[Sectors/Core Sectors\|Core Sectors]]**, a teeming hive of different life forms and cultures. Four hundred years have passed since the formation of **[[The Galaxy/The Pact\|The Pact]]**, an alliance forged by the most powerful and influential civilisations of known space. United by a common desire to survive and prosper in an otherwise harsh and uncaring universe, its members pledged cooperation, mutual defence, and exploration. The Pact rules over the Core with a unified goal of peace and to further exploration of the galaxy. 
 
-While the most powerful entities are governments, many corporations, religious organisations and other independent groups have risen to popularity and success on a galactic scale. Inside the Core, these organisations are compelled to follow **[[The Galaxy/The Pact\|Pact Law]]**, but these laws are harder to impose on those surviving out in **Frontier Space**.
+While the most powerful entities are governments, many corporations, religious organisations and other independent groups have risen to popularity and success on a galactic scale. Inside the Core, these organisations are compelled to follow **[[The Galaxy/The Pact#Pact Law\|Pact Law]]**, but these laws are harder to impose on those surviving out in **Frontier Space**.
 
 ---
 
@@ -14,7 +14,7 @@ Travel throughout a sector is done with the help of **[[Technology/Mass Drive En
 
 Mass drives are reliable and comparatively affordable, making them the backbone of interstellar commerce and travel. However, transit speeds are limited by the mass of the starship, local gravitational interference, and the efficiency of the drive itself. Because transit fields are disrupted by strong gravity wells, starships must travel some distance away from a planet or star before engaging their mass drive, and must similarly decelerate before reaching their destination. This "departure and approach" phase accounts for a significant portion of most journeys.
 
-Almost every sector has at least one star system in it that is home to a **[[Technology/Ring Gate\|Ring Gate]]**: colossal structures capable of propelling a ship at hyperlight velocities many magnitudes faster than a commercial mass drive. A carefully woven network of these Ring Gates spread throughout Frontier Space forms the Hyperlight Ring Network (HRN). While a mass-driven vessel may take days or weeks to cross a sector, a Ring Gate transit can reduce that same journey to mere hours. 
+Almost every sector has at least one star system in it that is home to a **[[Technology/Ring Gates\|Ring Gate]]**: colossal structures capable of propelling a ship at hyperlight velocities many magnitudes faster than a commercial mass drive. A carefully woven network of these Ring Gates spread throughout Frontier Space forms the **[[Technology/Ring Gates#Hyperlight Ring Network\|Hyperlight Ring Network]]** (HRN). While a mass-driven vessel may take days or weeks to cross a sector, a Ring Gate transit can reduce that same journey to mere hours. 
 
 These Ring Gates are owned and operated by a variety of governments, corporations, religious orders, and interstellar consortiums, with only a handful remaining independently owned. Control of a gate translates directly into political influence, economic leverage, and military power.
 
