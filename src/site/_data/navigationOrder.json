@@ -1,0 +1,26 @@
+{
+  "/": [
+    "The Galaxy",
+    "Factions",
+    "Sectors",
+    "Technology"
+  ],
+  "/The Galaxy": [
+    "Galaxy Overview",
+    "The Pact",
+    "Warpway"
+  ],
+  "/Factions": [
+    "Black Star Confederate",
+    "Star Guard Solutions"
+  ],
+  "/Sectors": [
+    "Core Sectors",
+    "Capra Sector"
+  ],
+  "/Technology": [
+    "Mass Drive Engines",
+    "Ring Gates",
+    "Xenotech"
+  ]
+}
